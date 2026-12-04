@@ -36,7 +36,7 @@ SearchGuru/
 2. Open the folder in VS Code.
 3. Open `index.html` in your browser.
 
-##Changing API key:
+## Changing API key:
 - Go into script.js, locate line 13
 - Remove the old API key and paste yours
 
