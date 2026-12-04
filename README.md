@@ -4,7 +4,7 @@ SearchGuru is a simple image search website. You type a word, press Search, and 
 
 ## Live Demo
 
-[Add your link here]
+https://muhammadh-kalgit.github.io/SearchGuru/
 
 ## Features
 
@@ -19,7 +19,7 @@ SearchGuru is a simple image search website. You type a word, press Search, and 
 - HTML
 - CSS (Flexbox and Grid)
 - JavaScript
-- [Add the image API or service you use, if any]
+- Wikimedia (for images)
 
 ## Project Structure
 
@@ -36,7 +36,9 @@ SearchGuru/
 2. Open the folder in VS Code.
 3. Open `index.html` in your browser.
 
-[If you use an API key, add the setup steps here.]
+##Changing API key:
+- Go into script.js, locate line 13
+- Remove the old API key and paste yours
 
 ## How to Use
 
